@@ -1,0 +1,48 @@
+{
+  "actualizado": "2026-12-08T11:36:00Z",
+  "fuente": "YouTube Data API v3",
+  "total_subs": 32770000,
+  "canales": {
+    "xturbo": {
+      "handle": "xTurbo_",
+      "subs": 7450000,
+      "subs_api": 7450000
+    },
+    "dagar": {
+      "handle": "dagar-minecraft",
+      "subs": 7200000,
+      "subs_api": 7200000
+    },
+    "arsel": {
+      "handle": "ARSEEL",
+      "subs": 6930000,
+      "subs_api": 6930000
+    },
+    "danomc": {
+      "handle": "DanoMC",
+      "subs": 3790000,
+      "subs_api": 3790000
+    },
+    "marzy": {
+      "handle": "TheMarZy",
+      "subs": 3600000,
+      "subs_api": 3600000
+    },
+    "mateo": {
+      "handle": "mateo.ferruz",
+      "subs": 2240000,
+      "subs_api": 2240000
+    },
+    "magagames": {
+      "handle": "MagaGamesMc",
+      "subs": 1560000,
+      "subs_api": 1560000
+    },
+    "dagar-roblox": {
+      "handle": "Dagar-Roblox",
+      "subs": 2560000,
+      "subs_api": 2560000
+    }
+  },
+  "bajadas": []
+}
