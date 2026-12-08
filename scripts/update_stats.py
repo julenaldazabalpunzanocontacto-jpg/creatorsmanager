@@ -106,7 +106,7 @@ def patch_html(st):
         # tarjetas del roster (index y listado)
         for slug in CREADORES:
             n = fmt(c[slug]["subs"], en)
-            t = sub(r'(href="[^"]*creadores/%s"[^>]*>.*?<span class="carta-subs">)[^<]*(<small>)' % slug, r"\g<1>%s\g<2>" % n, t)
+            t = sub(r'(<a class="carta[^"]*"[^>]*href="[^"]*creadores/%s">(?:(?!</a>).)*?<span class="carta-subs">)[^<]*(<small>)' % slug, r"\g<1>%s\g<2>" % n, t)
         # ficha: primer dato (suscriptores) y canal principal
         if ficha:
             n = fmt(c[ficha]["subs"], en)
