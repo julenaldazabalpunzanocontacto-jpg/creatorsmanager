@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-09T19:00:04Z",
+  "actualizado": "2026-12-10T20:56:10Z",
   "fuente": "YouTube Data API v3",
-  "total_subs": 32790000,
+  "total_subs": 32810000,
   "canales": {
     "xturbo": {
       "handle": "xTurbo_",
@@ -10,13 +10,13 @@
     },
     "dagar": {
       "handle": "dagar-minecraft",
-      "subs": 7210000,
-      "subs_api": 7210000
+      "subs": 7220000,
+      "subs_api": 7220000
     },
     "arsel": {
       "handle": "ARSEEL",
-      "subs": 6930000,
-      "subs_api": 6930000
+      "subs": 6940000,
+      "subs_api": 6940000
     },
     "danomc": {
       "handle": "DanoMC",
