@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-11T22:00:05Z",
+  "actualizado": "2026-12-12T20:46:55Z",
   "fuente": "YouTube Data API v3",
-  "total_subs": 32840000,
+  "total_subs": 32850000,
   "canales": {
     "xturbo": {
       "handle": "xTurbo_",
@@ -30,8 +30,8 @@
     },
     "mateo": {
       "handle": "mateo.ferruz",
-      "subs": 2260000,
-      "subs_api": 2260000
+      "subs": 2270000,
+      "subs_api": 2270000
     },
     "magagames": {
       "handle": "MagaGamesMc",
