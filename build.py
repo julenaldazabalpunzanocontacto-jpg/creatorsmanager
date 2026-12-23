@@ -7,7 +7,7 @@ Para cambiar textos o cifras, edita este archivo y vuelve a ejecutarlo.
 """
 import os
 
-DOMINIO = "https://creatorsmanager.es"
+DOMINIO = "https://www.creatorsmanager.es"
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 
 # ==================================================================

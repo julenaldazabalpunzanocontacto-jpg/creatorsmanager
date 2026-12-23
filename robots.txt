@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://creatorsmanager.es/sitemap.xml
+Sitemap: https://www.creatorsmanager.es/sitemap.xml
