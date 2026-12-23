@@ -176,7 +176,7 @@ def head(lang, titulo, desc, ruta_es, ruta_en, es_en=False):
 <meta name="theme-color" content="#171209">
 <title>{titulo}</title>
 <meta name="description" content="{desc}">
-<link rel="canonical" href="{DOMINIO}{ruta}">
+<link rel="canonical" href="{DOMINIO}{ruta.rstrip('/') or '/'}">
 <link rel="alternate" hreflang="es" href="{DOMINIO}{ruta_es}">
 <link rel="alternate" hreflang="en" href="{DOMINIO}{ruta_en}">
 <link rel="alternate" hreflang="x-default" href="{DOMINIO}{ruta_es}">
@@ -1416,7 +1416,7 @@ LEGAL_COOKIES = """
 def sitemap():
     rutas = ["/", "/creadores", "/marcas", "/soy-creador", "/agencia", "/contacto",
              "/aviso-legal", "/privacidad", "/cookies",
-             "/en/", "/en/creadores", "/en/marcas", "/en/soy-creador", "/en/agencia", "/en/contacto"]
+             "/en", "/en/creadores", "/en/marcas", "/en/soy-creador", "/en/agencia", "/en/contacto"]
     rutas += [f"/creadores/{c['slug']}" for c in CREADORES]
     rutas += [f"/en/creadores/{c['slug']}" for c in CREADORES]
     urls = "\n".join(f"  <url><loc>{DOMINIO}{r}</loc></url>" for r in rutas)
