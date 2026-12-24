@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-23T12:21:58Z",
+  "actualizado": "2026-12-24T12:31:36Z",
   "fuente": "YouTube Data API v3",
-  "total_subs": 32980000,
+  "total_subs": 33000000,
   "canales": {
     "xturbo": {
       "handle": "xTurbo_",
@@ -10,8 +10,8 @@
     },
     "dagar": {
       "handle": "dagar-minecraft",
-      "subs": 7310000,
-      "subs_api": 7310000
+      "subs": 7320000,
+      "subs_api": 7320000
     },
     "arsel": {
       "handle": "ARSEEL",
@@ -30,8 +30,8 @@
     },
     "mateo": {
       "handle": "mateo.ferruz",
-      "subs": 2310000,
-      "subs_api": 2310000
+      "subs": 2320000,
+      "subs_api": 2320000
     },
     "magagames": {
       "handle": "MagaGamesMc",
