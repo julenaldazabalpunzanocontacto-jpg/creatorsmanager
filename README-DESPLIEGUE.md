@@ -35,7 +35,7 @@ Incluyen validación, honeypot anti-spam, mensaje de éxito/error y asunto disti
 
 ## 5. Pendientes que dependen de ti
 
-- **Cifra de MagaGames**: su tarjeta sale sin número de suscriptores. Cuando la tengas, edita build.py (campo "subs" de magagames), ejecuta `python3 build.py` y sube los HTML. Si no quieres tocar Python, dímelo y te paso los HTML ya regenerados.
+- **Cifra de MagaGames**: su tarjeta sale sin número de suscriptores a propósito.
 - **Cifra de Dagar**: está puesta la de vuestro media kit (6,7M). Las fuentes públicas muestran fotos antiguas del canal con cifras distintas, así que dale un vistazo antes de publicar.
 - **Logos de marcas**: ya están montados Supabase, Hostinger, Arduino y hide.me (img/marcas/). Para añadir otra, suma su logo a esa carpeta y una línea en build.py.
 - **Testimonios**: hay 3 plantillas con corchetes en la portada. Rellénalos o pásamelos.
@@ -45,7 +45,11 @@ Incluyen validación, honeypot anti-spam, mensaje de éxito/error y asunto disti
 
 ## 6. Cómo editar textos en el futuro
 
-Toda la web se genera desde **build.py** (textos, roster, cifras, FAQ, en los dos idiomas). Lo más cómodo: edita ahí y ejecuta `python3 build.py`, que regenera los 29 HTML de golpe. También puedes editar cualquier .html directamente si es un cambio puntual.
+Los textos se cambian directamente en cada `.html` (español en la raíz, inglés en `en/`). El diseño está en `css/site.css` y el movimiento en `js/site.js`. `build.py` es el generador antiguo y está bloqueado: ya no coincide con la web.
+
+- **Suscriptores**: no se tocan a mano. `scripts/update_stats.py` los actualiza cada día en `stats.json` y en las páginas.
+- **El público de la portada**: cada persona es la misma cantidad de suscriptores y sale de `stats.json`. Está al final de `js/site.js`.
+- Si cambias `site.css` o `site.js`, sube el número de `?v=2` en las páginas para que nadie vea la versión vieja.
 
 ## Estructura
 

@@ -5,7 +5,9 @@ Ejecutar:  python3 build.py
 Produce todas las páginas HTML (ES y EN), sitemap.xml y robots.txt.
 Para cambiar textos o cifras, edita este archivo y vuelve a ejecutarlo.
 """
-import os
+import os, sys
+
+sys.exit("La web se edita directamente en los .html (rediseño de diciembre de 2026). Este generador se conserva solo como referencia: si lo ejecutas, borra el diseño actual.")
 
 DOMINIO = "https://www.creatorsmanager.es"
 RAIZ = os.path.dirname(os.path.abspath(__file__))
