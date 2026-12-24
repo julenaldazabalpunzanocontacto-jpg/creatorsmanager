@@ -491,15 +491,15 @@ def pagina_inicio(es_en):
   <div class="wrap">
     <h2 class="revelar">Marcas que confían en nosotros</h2>
     <p class="lead revelar">Más de 40 campañas con marcas de hosting, gaming, tecnología, apps y gran consumo de Europa, América y Asia.</p>
-    <div class="marquee revelar" role="img" aria-label="Supabase, Hostinger, Arduino, hide.me">
+    <div class="marquee revelar" role="img" aria-label="Supabase, Hostinger, Higgsfield, hide.me">
       <div class="marquee-pista">
         <div class="marca-logo"><img src="/img/marcas/supabase.png" alt="" loading="lazy"><span>Supabase</span></div>
         <div class="marca-logo"><img src="/img/marcas/hostinger.png" alt="" loading="lazy"><span>Hostinger</span></div>
-        <div class="marca-logo"><img src="/img/marcas/arduino.png" alt="" loading="lazy"><span>Arduino</span></div>
+        <div class="marca-logo"><img src="/img/marcas/higgsfield.svg" alt="" loading="lazy"><span>Higgsfield</span></div>
         <div class="marca-logo"><img src="/img/marcas/hideme.png" alt="" loading="lazy"><span>hide.me</span></div>
         <div class="marca-logo" aria-hidden="true"><img src="/img/marcas/supabase.png" alt="" loading="lazy"><span>Supabase</span></div>
         <div class="marca-logo" aria-hidden="true"><img src="/img/marcas/hostinger.png" alt="" loading="lazy"><span>Hostinger</span></div>
-        <div class="marca-logo" aria-hidden="true"><img src="/img/marcas/arduino.png" alt="" loading="lazy"><span>Arduino</span></div>
+        <div class="marca-logo" aria-hidden="true"><img src="/img/marcas/higgsfield.svg" alt="" loading="lazy"><span>Higgsfield</span></div>
         <div class="marca-logo" aria-hidden="true"><img src="/img/marcas/hideme.png" alt="" loading="lazy"><span>hide.me</span></div>
       </div>
     </div>
@@ -572,15 +572,15 @@ def pagina_inicio(es_en):
   <div class="wrap">
     <h2 class="revelar">Brands that trust us</h2>
     <p class="lead revelar">Over 40 campaigns with hosting, gaming, tech, app and consumer brands across Europe, the Americas and Asia.</p>
-    <div class="marquee revelar" role="img" aria-label="Supabase, Hostinger, Arduino, hide.me">
+    <div class="marquee revelar" role="img" aria-label="Supabase, Hostinger, Higgsfield, hide.me">
       <div class="marquee-pista">
         <div class="marca-logo"><img src="/img/marcas/supabase.png" alt="" loading="lazy"><span>Supabase</span></div>
         <div class="marca-logo"><img src="/img/marcas/hostinger.png" alt="" loading="lazy"><span>Hostinger</span></div>
-        <div class="marca-logo"><img src="/img/marcas/arduino.png" alt="" loading="lazy"><span>Arduino</span></div>
+        <div class="marca-logo"><img src="/img/marcas/higgsfield.svg" alt="" loading="lazy"><span>Higgsfield</span></div>
         <div class="marca-logo"><img src="/img/marcas/hideme.png" alt="" loading="lazy"><span>hide.me</span></div>
         <div class="marca-logo" aria-hidden="true"><img src="/img/marcas/supabase.png" alt="" loading="lazy"><span>Supabase</span></div>
         <div class="marca-logo" aria-hidden="true"><img src="/img/marcas/hostinger.png" alt="" loading="lazy"><span>Hostinger</span></div>
-        <div class="marca-logo" aria-hidden="true"><img src="/img/marcas/arduino.png" alt="" loading="lazy"><span>Arduino</span></div>
+        <div class="marca-logo" aria-hidden="true"><img src="/img/marcas/higgsfield.svg" alt="" loading="lazy"><span>Higgsfield</span></div>
         <div class="marca-logo" aria-hidden="true"><img src="/img/marcas/hideme.png" alt="" loading="lazy"><span>hide.me</span></div>
       </div>
     </div>
